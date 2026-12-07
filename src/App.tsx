@@ -1,5 +1,6 @@
 import Nav from "./components/Nav";
 import AltoPadrao from "./components/sections/AltoPadrao";
+import About from "./components/sections/About";
 import Footer from "./components/Footer";
 import Cta from "./components/sections/Cta";
 import Hero from "./components/sections/Hero";
@@ -11,6 +12,7 @@ function App() {
     <>
       <Nav />
       <Hero />
+      <About />
       <AltoPadrao />
       <Video />
       <Litoral />
